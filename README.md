@@ -96,7 +96,6 @@ graph TD
 |---|---|---|
 | [🤖 mcp-copilot-a2a](https://github.com/Anoopshukla-AI/mcp-copilot-a2a) | Multi-agent pipeline — Researcher → Analyst → Writer via MCP + A2A | LangGraph, NVIDIA NIM, ChromaDB |
 | [🏦 AI-Loan-Processing](https://github.com/Anoopshukla-AI/AI-Loan-Processing-Automation-) | Document AI + GPT-4o risk scoring, 10k+ docs/month | FastAPI, OpenAI, Docker |
-| [🎯 AI-Career-Copilot](https://github.com/Anoopshukla-AI/AI-Career-Copilot) | Automated job search, resume tailoring & application pipeline | n8n, Claude, Python |
 | [🛡️ enterprise-ai-control-plane](https://github.com/Anoopshukla-AI/enterprise-ai-control-plane) | LLM gateway with JWT, RBAC, audit logs — cut cloud spend 20% | FastAPI, Redis, PostgreSQL |
 | [📊 AIRADAR](https://github.com/Anoopshukla-AI/AIRADAR) | AI-powered competitive intelligence radar | LangChain, Tavily, Streamlit |
 | [⚡ n8n-automation-portfolio](https://github.com/Anoopshukla-AI/n8n-automation-portfolio) | 8 production workflows automating 70% of repetitive tasks | n8n, OpenAI, Webhooks |
